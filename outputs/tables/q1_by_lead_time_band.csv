@@ -1,0 +1,7 @@
+lead_time_band,appointments,no_shows,no_show_rate_pct,pct_of_all_no_shows
+0 Same day,38561,1792.0,4.65,8.03
+1-2 days,11938,2715.0,22.74,12.17
+3-7 days,20245,5055.0,24.97,22.66
+8-14 days,12025,3664.0,30.47,16.42
+15-30 days,17370,5661.0,32.59,25.37
+31+ days,10377,3424.0,33.0,15.35

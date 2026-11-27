@@ -1,0 +1,29 @@
+# Raw source data. Download from Kaggle, see docs/data_sources.md
+data/raw/*
+!data/raw/.gitkeep
+
+# Rebuilt by run_all.sh from the raw file
+data/noshow.duckdb
+data/processed/fct_appointments.csv
+data/processed/dim_patient.csv
+
+# Power BI project export and its binary caches. The .pbix is committed.
+dashboard/*.pbip
+dashboard/*.Report/
+dashboard/*.SemanticModel/
+
+# Office and Power BI temp files
+~$*
+*.tmp
+*.pbix.bak
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

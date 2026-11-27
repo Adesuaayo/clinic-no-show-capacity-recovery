@@ -1,0 +1,7 @@
+lead_time_band,appointments,sms_sent,pct_receiving_sms
+0 Same day,38561,0.0,0.0
+1-2 days,11938,0.0,0.0
+3-7 days,20245,11548.0,57.04
+8-14 days,12025,7004.0,58.25
+15-30 days,17370,10519.0,60.56
+31+ days,10377,6410.0,61.77

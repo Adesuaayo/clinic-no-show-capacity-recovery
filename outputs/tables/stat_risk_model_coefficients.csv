@@ -1,0 +1,12 @@
+feature,coefficient,odds_ratio
+same_day,-1.7711,0.1701
+prior_no_shows,0.5391,1.7145
+welfare_enrolled,0.2609,1.2981
+log_lead_time,0.238,1.2688
+sms_received,-0.2245,0.7989
+has_prior_no_show,0.1096,1.1158
+prior_appointments,-0.1019,0.9031
+age_scaled,-0.0981,0.9066
+is_female,-0.0449,0.9561
+chronic_condition_count,0.0449,1.0459
+dow,-0.0065,0.9936

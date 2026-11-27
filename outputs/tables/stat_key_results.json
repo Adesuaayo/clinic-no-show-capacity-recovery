@@ -1,0 +1,15 @@
+{
+  "sms_naive_diff_pp": 10.88,
+  "sms_stratified_diff_pp": -5.71,
+  "sms_adjusted_or": 0.778,
+  "sms_adjusted_or_ci": [
+    0.75,
+    0.806
+  ],
+  "logit_pseudo_r2": 0.0264,
+  "auc": 0.7319,
+  "top20_capture_pct": 37.3,
+  "top20_rate_pct": 37.7,
+  "base_rate_pct": 20.19,
+  "lift": 1.87
+}

@@ -1,0 +1,5 @@
+risk_tier,appointments,pct_of_appointments,no_shows,pct_of_no_shows,no_show_rate_pct
+Tier 1 high,4681,4.2,2178.0,9.8,46.53
+Tier 2,37948,34.3,10212.0,45.8,26.91
+Tier 3,26452,23.9,6693.0,30.0,25.3
+Tier 4 low,41435,37.5,3228.0,14.5,7.79

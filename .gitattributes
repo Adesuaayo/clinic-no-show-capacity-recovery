@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.pbix binary
+*.xlsx binary
+*.duckdb binary
+*.png binary
+*.pdf binary

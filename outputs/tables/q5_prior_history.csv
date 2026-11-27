@@ -1,0 +1,5 @@
+patient_history,appointments,no_show_rate_pct
+"Returning, no prior no-show",30727,15.25
+First ever booking,62296,20.83
+"Returning, 1 prior no-show",12863,25.05
+"Returning, 2+ prior no-shows",4630,30.86
